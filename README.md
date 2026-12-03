@@ -1,5 +1,7 @@
 # Nishchay
 
+> **Archived / Superseded:** Active development moved to **[`CodeWithRJ006/nishchay_sih`](https://github.com/CodeWithRJ006/nishchay_sih)** (SIH26036).
+
 Nishchay is a legal metrology platform prototype designed to digitize and secure the issuance and verification of weights and measures certificates.
 
 ## Quick Start
